@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z Index Intro</title>
+
+    <style> 
+        .swim-container {
+            position: relative;
+            margin-top: 100px;
+        }
+        .ring {
+            position: relative;
+            z-index: 10;
+        }
+        .boy {
+            position: relative;
+            top: 45px;
+            z-index: 15;
+        }
+        .water {
+            position: relative;
+            bottom: 80px;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+      <div class="swim-container">
+        <div class="box boy"><img src="./swim/boy.svg" alt=""></div>
+        <div class="box ring"><img src="./swim/ring.svg" alt=""></div>
+        <div class="box water"><img src="./swim/water.svg" alt=""></div>
+    </div>
+</body>
+</html>
